@@ -1,0 +1,28 @@
+.plat {
+display: grid;
+justify-content: center;
+align-items: center;
+
+
+      
+}
+    .hero {
+      background: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpJo-ThddGENgCgSlpi617NRQkfT8QQalJZA&s') center center / cover no-repeat;
+      height: 100vh;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-shadow: 1px 1px 4px #000;
+      margin-bottom: 70px;
+    }
+.shadow {
+box-shadow: 10px 10px 10px 10px ;
+
+
+}
+.body {
+flex-wrap: wrap;
+
+}
